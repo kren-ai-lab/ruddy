@@ -33,6 +33,10 @@ pip install "ruddy[manifold]"
 
 For development setup with `uv`, see [DEVELOPMENT.md](https://github.com/kren-ai-lab/ruddy/blob/main/DEVELOPMENT.md).
 
+## Tutorials
+
+Follow the [guided Ruddy tutorials](tutorials/README.md) for descriptor EDA, embedding-space analysis, and feature engineering. The [standalone examples](examples/README.md) provide separate workflows.
+
 ## Analyze a table
 
 ```python

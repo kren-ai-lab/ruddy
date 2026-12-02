@@ -216,3 +216,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Generated tutorial artifacts
+/tutorials/outputs/
+/tutorials/.cache/
+/tutorials/checkpoints/
