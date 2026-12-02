@@ -10,7 +10,8 @@ Use the guides below for input requirements, method choices and result interpret
 | Read, filter and export results; inspect exclusions and provenance | [Results](RESULTS_AND_PROVENANCE.md) |
 | Run several analyses with one configuration | [Unified analysis](UNIFIED_ANALYSIS.md) |
 | Run Ruddy from the terminal | [CLI reference](CLI_REFERENCE.md) |
-| Explore complete workflows and plots | [Example notebooks](../examples/README.md) |
+| Follow guided descriptor, embedding and feature-engineering workflows | [Tutorials](../tutorials/README.md) |
+| Explore standalone workflows and plots | [Example notebooks](../examples/README.md) |
 | Set up a checkout, change code and run checks | [Development guide](../DEVELOPMENT.md) |
 
 ## Python API help
