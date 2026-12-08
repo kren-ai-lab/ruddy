@@ -181,8 +181,30 @@ uv sync --all-extras --group examples
 uv run marimo edit examples/01_profiling_univariate.py
 ```
 
-## Citing and license
+## Citation
 
-If you use Ruddy in published work, please cite it using
-[`CITATION.cff`](https://github.com/kren-ai-lab/ruddy/blob/main/CITATION.cff), or the "Cite this repository" button on
-GitHub. Ruddy is released under the [MIT license](https://github.com/kren-ai-lab/ruddy/blob/main/LICENSE).
+If you use Ruddy in your research, please cite:
+
+> Álvarez Saravia, D.; Medina-Ortiz, D.
+> *Ruddy: Domain-Agnostic Statistical Exploratory Data Analysis for Tabular Datasets and Feature Representations*.
+> Version 0.2.2, 2026. Zenodo.
+> https://doi.org/10.5281/zenodo.22920317
+
+```bibtex
+@software{ruddy2026,
+  author    = {Álvarez Saravia, Diego and Medina-Ortiz, David},
+  title     = {{Ruddy}: Domain-Agnostic Statistical Exploratory Data Analysis for Tabular Datasets and Feature Representations},
+  year      = {2026},
+  version   = {0.2.2},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.22920317},
+  url       = {https://doi.org/10.5281/zenodo.22920317}
+}
+```
+
+The DOI above always points to the latest version. To cite a specific release, use its version DOI from the [Zenodo record](https://doi.org/10.5281/zenodo.22920317).
+Machine-readable metadata lives in [CITATION.cff](https://github.com/kren-ai-lab/ruddy/blob/main/CITATION.cff).
+
+## License
+
+**MIT**. See [LICENSE](https://github.com/kren-ai-lab/ruddy/blob/main/LICENSE).
