@@ -1,4 +1,4 @@
-# Development Guide
+# Development guide
 
 ## Prerequisites
 
@@ -24,7 +24,7 @@ uv sync --all-extras
 uv sync --all-extras --group examples
 ```
 
-## Common Tasks
+## Common tasks
 
 ```bash
 uv run task format    # sort imports + ruff format
@@ -53,7 +53,7 @@ bash examples/run_ci_examples.sh                         # run them all, as CI d
 uv run marimo edit examples/01_profiling_univariate.py   # open one interactively
 ```
 
-## Project Structure
+## Project structure
 
 The package uses a flat layout:
 

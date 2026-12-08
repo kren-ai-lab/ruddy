@@ -30,7 +30,7 @@ ones. `--debug` re-raises the original exception instead.
 
 ## Commands
 
-### `ruddy pipeline` — the unified run
+### `ruddy pipeline`: the unified run
 
 A single top-level command rather than a group: it orchestrates blocks from
 every group, selected explicitly with `--enable`, under one configuration and
@@ -56,7 +56,7 @@ In Python, `ruddy.validate_config(config, command="pipeline")` runs the same che
 
 With `--output-dir DIR`, every such command also writes `DIR.provenance.json` next to the directory: tool and version, effective parameters, a fingerprint of them, sha256 of the input files and of the output, the environment and the executed blocks. Nothing is written in stdout mode.
 
-### `ruddy inspect` — profiling and dataset diagnostics
+### `ruddy inspect`: profiling and dataset diagnostics
 
 | Command | Purpose |
 | --- | --- |
@@ -66,7 +66,7 @@ With `--output-dir DIR`, every such command also writes `DIR.provenance.json` ne
 | `outliers` | IQR/robust-Z outlier and numeric-quality diagnostics |
 | `multivariate` | Covariance, VIF/condition, Mahalanobis |
 
-### `ruddy analyze` — standalone analysis blocks
+### `ruddy analyze`: standalone analysis blocks
 
 | Command | Purpose |
 | --- | --- |
@@ -81,7 +81,7 @@ With `--output-dir DIR`, every such command also writes `DIR.provenance.json` ne
 | `bayesian` | Scoped Bayesian exploratory estimation |
 | `anomaly` | Isolation Forest and/or LOF |
 
-### `ruddy model` — explicit inferential models
+### `ruddy model`: explicit inferential models
 
 | Command | Purpose |
 | --- | --- |
@@ -91,7 +91,7 @@ With `--output-dir DIR`, every such command also writes `DIR.provenance.json` ne
 | `manova` | Main-effects MANOVA |
 | `permanova` | PERMANOVA + PERMDISP |
 
-### `ruddy project` — feature-space projections
+### `ruddy project`: feature-space projections
 
 | Command | Purpose |
 | --- | --- |

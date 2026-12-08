@@ -12,8 +12,8 @@ Results come back as Polars tables that carry sample counts, diagnostics and the
 
 Ruddy doesn't know about any particular domain and doesn't compute features.
 You bring the data or the representation, and Ruddy analyzes it.
-It also has no plotting code, but you can use your prefered library for visualizations.
-See [example notebooks](https://github.com/kren-ai-lab/ruddy/blob/main/examples/README.md) for more comprehensive examples.
+It also has no plotting code, but you can use your preferred library for visualizations.
+See [example notebooks](https://github.com/kren-ai-lab/ruddy/blob/main/examples/README.md) for more examples.
 
 ## Installation
 
