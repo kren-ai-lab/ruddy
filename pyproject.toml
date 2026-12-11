@@ -83,6 +83,16 @@ examples = [
     "matplotlib>=3.8",
     "plotly>=5.20",
 ]
+tutorials = [
+    "ipykernel>=7.4",
+    "matplotlib>=3.8",
+    "nbmake>=1.5.5",
+    "roxylib>=0.4",
+    "seaborn>=0.13",
+    "sylphy>=1.2.3",
+    "torch>=2.10,<3",
+    "transformers>=4.48,<5",
+]
 
 [tool.hatch.version]
 path = "ruddy/_version.py"
@@ -145,6 +155,13 @@ ignore = [
     "PT018",
     "S101",    # assert is how a test asserts
     "TC003",   # pytest resolves fixture annotations at runtime
+]
+"tutorials/*" = [
+    "INP001",  # notebooks are not a package
+    "T201",    # tutorials print result snippets by design
+    "D103",
+    "B018",    # a bare expression displays the cell value
+    "RUF001",  # Mann–Whitney keeps its en dash in prose
 ]
 "examples/*" = [
     "INP001",  # example scripts are intentionally standalone modules
