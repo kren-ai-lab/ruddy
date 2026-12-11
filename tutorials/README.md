@@ -10,7 +10,20 @@ These three guided notebooks use the same antibacterial peptide (ABP) dataset to
 
 These are guided Jupyter notebooks. The existing [examples](../examples/README.md) are separate standalone workflows.
 
-## Install
+## Run with uv
+
+From a Ruddy checkout, the `tutorials` dependency group installs every notebook dependency (Roxy, Sylphy, PyTorch, Transformers, plotting and Jupyter tools):
+
+```bash
+uv sync --group tutorials --all-extras
+uv run jupyter lab tutorials/
+# or execute all notebooks headlessly, as CI does (CPU embedding in notebook 02 exceeds the 300 s default cell timeout):
+uv run pytest --nbmake --nbmake-timeout=3000 tutorials/
+```
+
+The notebooks are committed with their outputs. The [tutorials workflow](../.github/workflows/tutorials.yml) executes them on every relevant change.
+
+## Install manually
 
 Ruddy supports Python 3.11–3.14. For all three notebooks use Python 3.11 or 3.12, because Sylphy requires Python <3.13. From the Ruddy checkout, create and activate an environment, then install Ruddy and the shared notebook tools:
 
