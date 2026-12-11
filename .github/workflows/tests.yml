@@ -44,6 +44,10 @@ jobs:
         with:
           python-version: "3.11"
       - name: Install lowest direct dependencies
-        run: uv sync --all-extras --resolution lowest-direct
+        # `uv sync` resolves every dependency group together, and the tutorials group needs
+        # scikit-learn>=1.8, which hides the project's own lower bounds. Install only the dev group.
+        run: |
+          uv venv
+          uv pip install --resolution lowest-direct --editable ".[manifold]" --group dev
       - name: Run tests
         run: uv run --no-sync pytest -q
